@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gimnasio Equis</title>
+<meta name="claude:search" content="Gimnasio de matemáticas multijugador en pixel art isométrico, al estilo de los hoteles virtuales con avatares. Creas un personaje, recorres salas, haces la fila de cada máquina resolviendo ecuaciones y ganas ropa y muebles para tu camarín. Juego educativo de lógica, cálculo mental y álgebra.">
+<link rel="stylesheet" href="/client/style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Sala del gimnasio. También puedes moverte con las flechas o desde el mapa."></canvas>
+<header id="hud" hidden><h1 id="room"></h1><p id="solved"></p></header>
+<section id="console" hidden aria-label="Consola de ejercicios"></section>
+<section id="panel" hidden></section>
+<nav id="bar" hidden aria-label="Menú">
+  <button data-open="mapa">Mapa</button><button data-open="vestidor">Vestidor</button><button data-open="premios">Premios</button>
+  <button data-open="decorar">Camarín</button><button data-open="decir">Decir</button>
+</nav>
+<div id="notices" role="status" aria-live="polite"></div>
+<main id="welcome" hidden></main>
+<script type="module" src="/client/main.js"></script>
+</body>
+</html>
